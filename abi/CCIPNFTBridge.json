@@ -1,0 +1,25 @@
+[
+  {
+    "type": "function",
+    "name": "sendNFT",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      { "name": "destinationChainSelector", "type": "uint64" },
+      { "name": "receiver", "type": "address" },
+      { "name": "tokenId", "type": "uint256" }
+    ],
+    "outputs": [{ "name": "messageId", "type": "bytes32" }]
+  },
+  {
+    "type": "event",
+    "name": "NFTSent",
+    "anonymous": false,
+    "inputs": [
+      { "name": "messageId", "type": "bytes32", "indexed": true },
+      { "name": "destinationChainSelector", "type": "uint64", "indexed": true },
+      { "name": "receiver", "type": "address", "indexed": true },
+      { "name": "tokenId", "type": "uint256", "indexed": false },
+      { "name": "tokenURI", "type": "string", "indexed": false }
+    ]
+  }
+]

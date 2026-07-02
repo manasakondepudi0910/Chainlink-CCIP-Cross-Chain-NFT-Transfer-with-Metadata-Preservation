@@ -1,0 +1,20 @@
+{
+  "name": "ccip-cross-chain-nft-bridge",
+  "version": "1.0.0",
+  "description": "Chainlink CCIP cross-chain NFT bridge with Foundry and CLI",
+  "main": "cli/transfer.js",
+  "type": "module",
+  "scripts": {
+    "transfer": "node cli/transfer.js",
+    "check": "node cli/transfer.js --help",
+    "verify:submission": "node cli/verify-submission.js",
+    "verify:onchain": "node cli/verify-onchain.js",
+    "verify:contracts": "node cli/verify-contracts.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.16.0",
+    "solc": "^0.8.30",
+    "uuid": "^11.1.0"
+  }
+}
